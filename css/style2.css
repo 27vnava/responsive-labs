@@ -1,0 +1,181 @@
+/* Box-sizing reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 100%;
+    
+   scroll-behavior: smooth;
+ 
+
+}
+body {
+    /* background-color: blue; */
+    background-color:#faa2c1;
+}
+p{
+    font-family: 'Lucida Sans'; 
+    font-size: 1.2rem;
+    color:#a61e4d;
+   } 
+
+.icon{
+    color: purple;
+    font-size: 100px;
+}
+h1{
+     
+    font-size: 3.815rem;
+    color:#c2255c;
+    font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+h2 { font-family: 'Lucida Sans'; 
+    font-size: 3.052rem;
+    color:rgb(255, 61, 165);
+    line-height: 1.75; 
+
+} 
+.class1{
+    color: blue;
+}
+
+.class2{
+    color: purple;
+}
+h3 { font-family: 'Lucida Sans'; 
+    font-size: 2.441rem;
+    color:deeppink;
+
+}
+
+h4 { font-family: 'Lucida Sans'; 
+    font-size: 1.953rem;
+    color:deeppink;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+a:link { 
+    color:blueviolet;
+} 
+a:visited{
+    color:rgb(255, 71, 108);
+}
+
+a:hover{
+    color: purple;
+}
+
+a:active{
+    color: green;
+}
+hr{ 
+    border: 0; 
+    width: 80%;
+    color:crimson; 
+    height:5px;
+}
+th {
+    color:crimson; 
+    font-size: 1.2rem;
+    border: 1px solid rgb(148, 0, 86);
+}
+
+td {
+    color:darkmagenta; 
+    font-size: 1.1rem;
+    border: 1px purple;
+}
+/*Petra helped me remember how to make a comment*/
+
+.container {
+    width: 56rem;
+    margin: 3rem auto;
+    
+
+    
+}
+header {
+    border-bottom: 1px dotted #bbbbbb;
+    width: 25rem;
+    margin-bottom: 4rem;
+   
+}
+
+.title {
+    border-bottom: 1px dotted #bbbbbb;
+    width: 25rem;
+    margin-bottom: 4rem;
+   
+}
+section {
+    margin-bottom: 3rem;
+     /* background-color: rgba(238 131 210 0.6); */
+     background-color: rgba(255, 99, 71, 0.6);
+     padding: 10px;
+     border-radius:15px;
+     border: 5px black solid;
+}
+
+.section {
+    margin-bottom: 3rem;
+     /* background-color: rgba(238 131 210 0.6); */
+     background-color: rgba(255, 99, 71, 0.6);
+     padding: 10px;
+     border-radius:15px;
+     border: 5px black solid;
+}
+.img_box{
+    box-shadow: 10px 10px green;
+}
+
+.fancyLink{
+    background-color: lightblue;
+    padding: 1rem 1rem;
+    margin: 1rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.fancyLink:hover{
+    background-color: dodgerblue;
+    box-shadow: 0rem 0.5rem 0.5rem -0.2rem rgba(0,0,0,.2);
+    transform: translateY(-2px);
+}
+
+
+.cursive{
+  font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav a {
+    background-color: aquamarine;
+}
+nav a:hover{   background-color: rgb(255, 1, 158); } 
+
+header {
+    position: sticky;
+    top: 0;
+    opacity: 0.7;
+    background-color: white;
+}
+header {
+    position: sticky;
+    top: 0;
+    opacity: 0.7;
+    background-color: white;
+}
