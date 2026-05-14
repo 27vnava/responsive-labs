@@ -28,7 +28,8 @@ p{
 }
 h1{
      
-    font-size: 3.815rem;
+    font-size: 2.986rem;
+font-size: clamp(2.986rem, 0.9716161616161618rem + 5.301010101010101vw, 5.61rem);
     color:#c2255c;
     font-family: "Ballet", cursive;
   font-optical-sizing: auto;
@@ -36,7 +37,9 @@ h1{
   font-style: normal;
 }
 h2 { font-family: 'Lucida Sans'; 
-    font-size: 3.052rem;
+    font-size: 2.488rem;
+font-size: clamp(2.488rem, 2.1438rem + 1.7209999999999996vw, 4.209rem);
+    
     color:rgb(255, 61, 165);
     line-height: 1.75; 
 
@@ -49,13 +52,15 @@ h2 { font-family: 'Lucida Sans';
     color: purple;
 }
 h3 { font-family: 'Lucida Sans'; 
-    font-size: 2.441rem;
+  font-size: 2.074rem;
+font-size: clamp(2.074rem, 1.8573999999999997rem + 1.0830000000000002vw, 3.157rem);
     color:deeppink;
 
 }
 
 h4 { font-family: 'Lucida Sans'; 
-    font-size: 1.953rem;
+   font-size: 1.728rem;
+font-size: clamp(1.728rem, 1.5997999999999999rem + 0.6410000000000002vw, 2.369rem);
     color:deeppink;
 
 }
