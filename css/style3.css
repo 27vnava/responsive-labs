@@ -21,3 +21,19 @@
     .nav-desktop 
         display: none;
     }
+
+@media (max-width:40rem) { 
+ transform: translateX(0%); 
+}
+
+.nav-mobile { 
+    transform: translateX (-150%); 
+    transition: transform .5s ease; 
+}
+
+.check { 
+    position: absolute; 
+    left: -500px; 
+
+} 
+
