@@ -1,43 +1,95 @@
+/* ==========================================
+   DESKTOP / BASE STYLES
+   ========================================== */
+
+/* Step 3.a.ii: Set the nav-desktop to display by default */
 .nav-desktop {
     display: block;
 }
 
-.nav-desktop ul { 
-    display: flex; 
-    list-style: none; 
-    flex-direction: row; 
-    gap: 16px; 
-
+/* Step 3.a.iv: Desktop navigation list layout rules */
+.nav-desktop ul {
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap: 16px;
 }
 
+/* Step 4.a: Rules governing the transition so you can see the slide */
+.nav-mobile {
+    transform: translateX(-150%);
+    transition: transform .5s ease;
+}
+
+/* Step 3.b.iii: Mobile navigation list layout rules */
 .nav-mobile ul {
-    display: flex; 
-    list-style: none; 
-    flex-direction:column; 
-    gap: 16px; 
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    gap: 16px;
 }
+
+/* Step 6: Hide the checkbox by moving it 500px offscreen to the left */
+.check {
+    position: absolute;
+    left: -500px;
+}
+
+/* Step 7: Hide both icons at desktop sizes */
+.hamburger {
+    display: none;
+}
+
+
+/* ==========================================
+   MOBILE STYLES (MEDIA QUERY)
+   ========================================== */
 
 @media (max-width: 40rem) {
-    .nav-desktop 
+
+    /* Step 3.c & Step 8: Make nav-desktop disappear when screen size is small */
+    .nav-desktop {
         display: none;
     }
 
-@media (max-width:40rem) { 
- transform: translateX(0%); 
+    /* Step 8: Set up the unchecked state at mobile (menu offscreen to the left) */
+    .nav-mobile {
+        transform: translateX(-150%);
+    }
+
+    /* Step 8: Show the hamburger block wrapper container */
+    .hamburger {
+        display: block;
+    }
+
+    /* Step 8: Show the hamburger menu icon, but NOT the cross (close) icon */
+    .nav-icon-hamburger {
+        display: block;
+    }
+
+    .nav-icon-close {
+        display: none;
+    }
+
+    /* ------------------------------------------
+       CHECKED STATES (Step 9 - Placed after everything else)
+       ------------------------------------------ */
+
+    /* 1) Hide the hamburger icon visually, functionally, and for screen readers */
+    .check:checked ~ .hamburger .nav-icon-hamburger {
+        opacity: 0;
+        pointer-events: none;
+        visibility: hidden;
+        /* display: none; */
+    }
+
+    /* 2) Show the cross icon when checked */
+    .check:checked ~ .hamburger .nav-icon-close {
+        display: block;
+    }
+
+    /* 3) Bring the mobile navigation back on screen (slide in to default location) */
+    .check:checked ~ .nav-mobile {
+        transform: translateX(0%);
+    }
 }
-
-.nav-mobile { 
-    transform: translateX (-150%); 
-    transition: transform .5s ease; 
-}
-
-.check { 
-    position: absolute; 
-    left: -500px; 
-
-} 
-
-.hamburger {
-    display: none; 
-} 
-
